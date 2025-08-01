@@ -55,25 +55,7 @@ dotnet run
 
 ---
 
-## ✅ How to Build and Run Any Application
 
-1. **Install .NET SDK**: Make sure you have the .NET SDK installed from [https://dotnet.microsoft.com/download](https://dotnet.microsoft.com/download)
-
-2. **Open Terminal**: Open a terminal or command prompt
-
-3. **Navigate to Project**: Use `cd` to navigate into any of the project folders listed above
-
-4. **Run Application**: Execute `dotnet run` to start the application
-
----
-
-## 📋 Prerequisites
-
-- .NET 6.0 SDK or later
-- Any text editor or IDE (Visual Studio, VS Code, etc.)
-- Terminal/Command Prompt access
-
----
 
 ## 🚀 Quick Start
 
